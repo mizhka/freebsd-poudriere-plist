@@ -358,6 +358,7 @@ www/yt-dlp
 x11-fm/pcmanfm
 x11-toolkits/gtksourceview3
 x11-toolkits/py-tkinter
+x11-toolkits/py-wxpython
 x11-wm/jwm
 x11-wm/skippy-xd
 x11/alacritty
