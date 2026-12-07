@@ -214,6 +214,7 @@ math/py-numpy
 math/py-pandas
 misc/alpaca
 misc/cloc
+misc/comfyui
 misc/llama-cpp
 misc/pytorch
 misc/py-pytorch
